@@ -8,6 +8,8 @@ header{position:sticky;top:0;background:rgba(255,250,244,.97);border-bottom:1px 
 .nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:30px;padding:14px 20px;flex-wrap:wrap}
 .logo{font-size:30px;font-weight:bold;color:var(--ink);display:inline-flex;align-items:center;gap:9px}
 .logomark{width:36px;height:36px;flex:none}.logo span{color:var(--rose)}
+.logo>span{color:var(--ink)}
+.logo>span>span{color:var(--rose)}
 .nav nav{display:flex;gap:18px;font-family:Arial,sans-serif;font-size:14.5px;flex-wrap:wrap}.nav nav a{color:var(--ink)}
 .wrap{max-width:1180px;margin:auto;padding:34px 20px}
 .hero{position:relative;max-width:1180px;margin:26px auto 6px;padding:0 20px}
